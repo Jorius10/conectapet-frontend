@@ -1,0 +1,12 @@
+# Archivos generados por sistema
+Thumbs.db
+.DS_Store
+desktop.ini
+*.log
+
+# Fotos de perfil de usuarios (generadas en runtime)
+public/img/perfiles/
+
+# Editor
+.vscode/
+.idea/
